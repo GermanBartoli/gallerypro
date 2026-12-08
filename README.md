@@ -5,7 +5,7 @@
 <p align="center"><strong>Encontrá fotos sin álbum y explorá tu biblioteca de Google Fotos con filtros y una galería independiente.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/GermanBartoli/gallerypro/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/gallerypro?label=versión&amp;style=flat-square&amp;color=3567a5" alt="Última versión publicada" /></a>
+  <a href="https://github.com/GermanBartoli/gallerypro/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/gallerypro?label=versi%C3%B3n&amp;style=flat-square&amp;color=3567a5" alt="Última versión publicada" /></a>
   <img src="https://img.shields.io/badge/Proyecto-Chrome%20MV3-3567a5?style=flat-square" alt="Proyecto · Chrome MV3" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-Filtros%20por%20%C3%A1lbum-3567a5?style=flat-square" alt="Función · Filtros por álbum" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-Solo%20lectura-3567a5?style=flat-square" alt="Función · Solo lectura" />
