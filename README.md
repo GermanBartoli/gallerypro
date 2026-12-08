@@ -1,11 +1,26 @@
-# GalleryPRO
+<p align="center"><img src="assets/icon128.png" alt="GalleryPRO" width="104" /></p>
 
-**Encontrá fotos sin álbum y explorá tu biblioteca de Google Fotos con filtros y una galería independiente.**
+<h1 align="center">GalleryPRO</h1>
 
-[![Repositorio](https://img.shields.io/badge/GitHub-GermanBartoli-181717?logo=github)](https://github.com/GermanBartoli/gallerypro)
-[![Verificaciones](https://github.com/GermanBartoli/gallerypro/actions/workflows/validar.yml/badge.svg)](https://github.com/GermanBartoli/gallerypro/actions/workflows/validar.yml)
+<p align="center"><strong>Encontrá fotos sin álbum y explorá tu biblioteca de Google Fotos con filtros y una galería independiente.</strong></p>
 
-[Descargas](https://github.com/GermanBartoli/gallerypro/releases) · [Empezar](#primeros-pasos) · [Mapa del repositorio](#mapa-del-repositorio) · [Autoría](#autoría-de-esta-documentación)
+<p align="center">
+  <a href="https://github.com/GermanBartoli/gallerypro/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/gallerypro?label=versión&amp;style=flat-square&amp;color=3567a5" alt="Última versión publicada" /></a>
+  <img src="https://img.shields.io/badge/Proyecto-Chrome%20MV3-3567a5?style=flat-square" alt="Proyecto · Chrome MV3" />
+  <img src="https://img.shields.io/badge/Funci%C3%B3n-Filtros%20por%20%C3%A1lbum-3567a5?style=flat-square" alt="Función · Filtros por álbum" />
+  <img src="https://img.shields.io/badge/Funci%C3%B3n-Solo%20lectura-3567a5?style=flat-square" alt="Función · Solo lectura" />
+  <a href="https://github.com/GermanBartoli/gallerypro"><img src="https://img.shields.io/badge/GitHub-GermanBartoli-181717?logo=github" alt="Repositorio" /></a>
+  <a href="https://github.com/GermanBartoli/gallerypro/actions/workflows/validar.yml"><img src="https://github.com/GermanBartoli/gallerypro/actions/workflows/validar.yml/badge.svg" alt="Verificaciones" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/GermanBartoli/gallerypro/releases">Descargas</a> ·
+  <a href="#primeros-pasos">Empezar</a> ·
+  <a href="#mapa-del-repositorio">Mapa del repositorio</a> ·
+  <a href="#autoría-de-esta-documentación">Autoría</a>
+</p>
+
+![GalleryPRO](docs/media/gallerypro-logo.png)
 
 ## Primeros pasos
 
@@ -14,8 +29,6 @@
 3. Combiná filtros, abrí la galería o consultá los álbumes de una foto. Usá Actualizar análisis después de cambiar tu biblioteca.
 
 ## Referencia y detalles
-
-<img src="docs/media/gallerypro-logo.png" alt="GalleryPRO: más claridad para tu biblioteca de Google Fotos" width="500">
 
 Activá el filtro, encontrá las fotos sin álbum y explorá tu galería. **Pulsá el GIF para ver el video completo.**
 
