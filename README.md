@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/GermanBartoli/gallerypro/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/gallerypro?label=versi%C3%B3n&amp;style=flat-square&amp;color=3567a5" alt="Última versión publicada" /></a>
-  <img src="https://img.shields.io/badge/Proyecto-Chrome%20MV3-3567a5?style=flat-square" alt="Proyecto · Chrome MV3" />
+  <img src="https://img.shields.io/badge/Tecnolog%C3%ADa-JavaScript%20%2B%20Manifest%20V3-3567a5?style=flat-square" alt="Tecnología · JavaScript + Manifest V3" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-Filtros%20por%20%C3%A1lbum-3567a5?style=flat-square" alt="Función · Filtros por álbum" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-Solo%20lectura-3567a5?style=flat-square" alt="Función · Solo lectura" />
   <a href="https://github.com/GermanBartoli/gallerypro"><img src="https://img.shields.io/badge/GitHub-GermanBartoli-181717?logo=github" alt="Repositorio" /></a>
