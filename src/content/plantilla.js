@@ -9,7 +9,7 @@ function montarPanel(root) {
   root.append(
     node('style',{},'__GALLERYPRO_CSS__'),
     node('section',{class:'panel',id:'panel','aria-label':'GalleryPRO',hidden:''},
-      node('header',{},node('span',{class:'brand'},'▧ Gallery',node('span',{},'PRO')),node('button',{id:'collapse','aria-label':'Cerrar panel de GalleryPRO'},'×')),
+      node('header',{},node('h1',{class:'brand'},'▧ Gallery',node('span',{},'PRO')),node('button',{id:'collapse','aria-label':'Cerrar panel de GalleryPRO'},'×')),
       node('div',{id:'body'},
         node('p',{class:'intro'},'Encontrá las fotos que todavía no tienen álbum.'),
         node('div',{class:'actions'},node('button',{id:'scan',class:'primary'},'Analizar biblioteca'),node('button',{id:'cancel',disabled:''},'Cancelar')),
@@ -24,6 +24,6 @@ function montarPanel(root) {
         node('p',{class:'status',role:'status','aria-live':'polite'},'Listo para analizar · Solo lectura'),
         node('button',{id:'gallery',class:'wide'},'Abrir galería de GalleryPRO'),
         node('small',{},'Sin modificar tus fotos. Volvé a analizar si cambian tus álbumes.'))),
-    node('dialog',{},node('header',{},node('h2',{},'Galería ',node('span',{},'GalleryPRO')),node('button',{id:'close'},'Cerrar')),node('div',{id:'results'}))
+    node('dialog',{'aria-labelledby':'titulo-galeria'},node('header',{},node('h2',{id:'titulo-galeria'},'Galería ',node('span',{},'GalleryPRO')),node('button',{id:'close'},'Cerrar')),node('div',{id:'results'}))
   );
 }

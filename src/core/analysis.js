@@ -7,11 +7,16 @@ export function classify(item, members, complete) {
   return complete ? 'sin-album' : 'pendiente';
 }
 
-export async function readPages(fetchPage, accept, signal) {
+// Un único presupuesto para el listado, cada álbum y la biblioteca.
+const limitePaginas = 10000;
+
+export async function readPages(fetchPage, accept, signal, presupuesto = { restantes: limitePaginas }) {
   let cursor = null;
   const visited = new Set();
   do {
     signal.throwIfAborted();
+    if (presupuesto.restantes <= 0) throw new Error('Se alcanzó el límite de páginas. Análisis incompleto.');
+    presupuesto.restantes--;
     const page = await fetchPage(cursor);
     signal.throwIfAborted();
     if (!page || !Array.isArray(page.items)) throw new Error('La respuesta de Google Fotos cambió. Análisis incompleto.');
@@ -27,12 +32,13 @@ export async function readPages(fetchPage, accept, signal) {
 export async function analyze(api, signal, update) {
   const state = { items: new Map(), members: new Set(), membership: new Map(), albumItems: new Map(), albums: 0, processedAlbums: 0, complete: false, phase: 'Leyendo álbumes' };
   const albums = new Map();
+  const presupuesto = { restantes: limitePaginas };
   update(state);
   await readPages(c => api.albums(c, signal), rows => {
     rows.forEach(row => albums.set(row.id, row));
     state.albums = albums.size;
     update(state);
-  }, signal);
+  }, signal, presupuesto);
   for (const album of albums.values()) {
     state.phase = 'Analizando contenido de álbumes';
     await readPages(c => api.album(album, c, signal), rows => {
@@ -46,7 +52,7 @@ export async function analyze(api, signal, update) {
         if (item.key) state.members.add(item.key);
       }
       update(state);
-    }, signal);
+    }, signal, presupuesto);
     state.processedAlbums++;
     update(state);
   }
@@ -54,7 +60,7 @@ export async function analyze(api, signal, update) {
   await readPages(c => api.library(c, signal), rows => {
     rows.forEach(row => state.items.set(row.id, row));
     update(state);
-  }, signal);
+  }, signal, presupuesto);
   signal.throwIfAborted();
   state.complete = true;
   state.phase = 'Análisis completo';

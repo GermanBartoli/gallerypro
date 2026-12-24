@@ -54,6 +54,35 @@ test('detecta cursores repetidos y páginas inválidas',async()=>{
   await assert.rejects(readPages(async()=>({}),()=>{},signal()),/incompleto/);
 });
 
+test('corta aun cuando cada respuesta devuelve un cursor nuevo',async()=>{
+  let llamadas=0;
+  await assert.rejects(readPages(async()=>{
+    assert.ok(++llamadas<=10000);
+    return page([],String(llamadas));
+  },()=>{},signal()),/límite de páginas.*incompleto/);
+  assert.equal(llamadas,10000);
+});
+
+test('el límite es compartido y admite terminar justo en la última página',async()=>{
+  for (const continuar of [false,true]) {
+    let llamadas=0, ultimo;
+    const api={
+      albums:async()=>page([{id:'uno'},{id:'dos'}]),
+      album:async()=>page([]),
+      library:async()=>{
+        assert.ok(++llamadas<=9997);
+        return page([],continuar || llamadas<9997 ? String(llamadas) : null);
+      }
+    };
+    const analisis=analyze(api,signal(),s=>{ultimo=s;});
+    if (continuar) await assert.rejects(analisis,/límite de páginas.*incompleto/);
+    else await analisis;
+    assert.equal(llamadas,9997);
+    assert.equal(ultimo.complete,!continuar);
+    assert.equal(ultimo.processedAlbums,2);
+  }
+});
+
 test('biblioteca y álbumes vacíos completan sin falsos positivos',async()=>{
   const result=await analyze({albums:async()=>page([]),library:async()=>page([])},signal(),()=>{});
   assert.equal(result.complete,true);
