@@ -57,6 +57,8 @@ Descargá el ZIP de GalleryPRO, descomprimilo y cargá esa carpeta en Chrome med
 
 ## Instalación
 
+`pnpm test` usa [Bun 1.5.0](https://bun.com/docs/installation) con aislamiento por archivo. Para ejecutar las mismas pruebas con Node.js, usá `pnpm run test:node`.
+
 Requisitos de desarrollo: Node.js 24 o posterior y Git. No hay paquetes que instalar.
 
 ```sh
@@ -119,7 +121,7 @@ docs/              Arquitectura, privacidad y verificación
 
 ## Desarrollo
 
-`pnpm test` ejecuta las pruebas de Node; `pnpm run build` valida la sintaxis y genera la extensión; `pnpm run package` crea el ZIP en Windows. GitHub Actions valida pruebas y compilación, y guarda un artefacto instalable.
+`pnpm run build` valida la sintaxis y genera la extensión. El comando `pnpm run package` crea el ZIP en Windows. GitHub Actions valida pruebas y compilación, y guarda un artefacto instalable.
 
 Ver [arquitectura](docs/arquitectura.md), [verificación](docs/verificacion.md) y [cómo contribuir](CONTRIBUTING.md).
 
