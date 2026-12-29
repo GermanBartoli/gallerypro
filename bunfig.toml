@@ -1,0 +1,31 @@
+[fmt]
+endOfLine = "crlf"
+printWidth = 100
+singleQuote = true
+
+[[lint.overrides]]
+files = ["src/content/preferences.js", "src/sidebar/background.js", "src/sidebar/panel.js"]
+[lint.overrides.globals]
+chrome = "readonly"
+
+# La compilación reúne estos módulos y el panel carga plantilla.js antes que panel.js.
+[[lint.overrides]]
+files = ["src/content/app.js", "src/sidebar/panel.js"]
+[lint.overrides.globals]
+montarPanel = "readonly"
+node = "readonly"
+
+[[lint.overrides]]
+files = ["src/content/app.js", "src/gallery/view.js"]
+[lint.overrides.globals]
+albumsFor = "readonly"
+matchesFilters = "readonly"
+
+[[lint.overrides]]
+files = ["src/content/app.js"]
+[lint.overrides.globals]
+accountIdentity = "readonly"
+analyze = "readonly"
+createGoogleApi = "readonly"
+navigationContainer = "readonly"
+renderGallery = "readonly"

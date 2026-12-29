@@ -59,6 +59,12 @@ Descargá el ZIP de GalleryPRO, descomprimilo y cargá esa carpeta en Chrome med
 
 `pnpm test` usa [Bun 1.5.0](https://bun.com/docs/installation) con aislamiento por archivo. Para ejecutar las mismas pruebas con Node.js, usá `pnpm run test:node`.
 
+- `pnpm run lint` revisa el código. Los errores frenan la publicación y las advertencias quedan visibles.
+- `pnpm run fmt:check` revisa sin escribir los archivos JavaScript y TypeScript nuevos o modificados respecto de `HEAD`.
+- `pnpm run fmt` aplica el formato a esos archivos completos con finales CRLF. Revisá el diff antes de agregarlos al commit.
+
+GitHub Actions comprueba el formato de los archivos del envío o de la solicitud de cambios. En ejecuciones sin una referencia anterior, revisa el último commit.
+
 Requisitos de desarrollo: Node.js 24 o posterior y Git. No hay paquetes que instalar.
 
 ```sh

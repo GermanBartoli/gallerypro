@@ -1,10 +1,13 @@
 {
   "name": "gallerypro",
-  "version": "0.3.17",
+  "version": "0.3.18",
   "private": true,
   "type": "module",
   "description": "Herramientas para explorar Google Fotos y encontrar fotos sin álbum",
   "scripts": {
+    "lint": "bun lint --no-script",
+    "fmt": "bun fmt --no-script --changed=HEAD \"**/*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}\"",
+    "fmt:check": "bun run fmt --check",
     "test": "bun test --isolate --no-env-file --no-install ./tests/",
     "test:node": "node --test tests/*.test.js",
     "build": "node scripts/build.js",
