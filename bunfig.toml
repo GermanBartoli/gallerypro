@@ -3,6 +3,9 @@ endOfLine = "crlf"
 printWidth = 100
 singleQuote = true
 
+[lint]
+maxWarnings = 0
+
 [[lint.overrides]]
 files = ["src/content/preferences.js", "src/sidebar/background.js", "src/sidebar/panel.js"]
 [lint.overrides.globals]
@@ -29,3 +32,6 @@ analyze = "readonly"
 createGoogleApi = "readonly"
 navigationContainer = "readonly"
 renderGallery = "readonly"
+
+[test]
+coverageReporter = ["text", "lcov"]

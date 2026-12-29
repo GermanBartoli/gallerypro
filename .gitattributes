@@ -4,3 +4,4 @@
 *.gif binary
 *.zip binary
 *.yaml text eol=crlf
+.githooks/pre-commit text eol=lf
