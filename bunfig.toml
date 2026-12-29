@@ -34,4 +34,5 @@ navigationContainer = "readonly"
 renderGallery = "readonly"
 
 [test]
+coverageThreshold = { lines = 1.0, functions = 1.0 }
 coverageReporter = ["text", "lcov"]
